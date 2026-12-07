@@ -2,7 +2,7 @@
 
 This repository centralizes implementations and studies on **concurrent programming and process synchronization**. The goal is to explore solutions to classical concurrency problems, dealing with race conditions, deadlocks, and starvation.
 
-The solutions are implemented using the POSIX Threads (`pthreads`) library in C, applying synchronization primitives such as **Mutexes**, **Condition Variables**, and **Semaphores**.
+The solutions are implemented using the POSIX Threads (`pthreads`) library in C, applying synchronization primitives such as **Mutexes**, **Condition Variables**, **Semaphores**, and **Barriers**. Others topics was studied but aren't avaiable in this repository such as **Monitors** and **Message Passing**.
 
 ## Classic Problems Addressed
 
